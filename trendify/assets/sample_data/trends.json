@@ -1,0 +1,80 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Avatar: The Way of Water",
+      "description": "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora.",
+      "rating": 8.1,
+      "year": 2022,
+      "imageUrl": "https://via.placeholder.com/300x400/4A90E2/FFFFFF?text=Avatar+2"
+    },
+    {
+      "id": "2", 
+      "title": "Top Gun: Maverick",
+      "description": "After thirty years, Maverick is still pushing the envelope as a top naval aviator.",
+      "rating": 8.3,
+      "year": 2022,
+      "imageUrl": "https://via.placeholder.com/300x400/E94B3C/FFFFFF?text=Top+Gun"
+    },
+    {
+      "id": "3",
+      "title": "Black Panther: Wakanda Forever", 
+      "description": "The people of Wakanda fight to protect their home from intervening world powers.",
+      "rating": 7.3,
+      "year": 2022,
+      "imageUrl": "https://via.placeholder.com/300x400/9013FE/FFFFFF?text=Black+Panther"
+    }
+  ],
+  "music": [
+    {
+      "id": "1",
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "album": "Harry's House",
+      "duration": "2:47",
+      "imageUrl": "https://via.placeholder.com/300x300/FF6B6B/FFFFFF?text=Harry+Styles"
+    },
+    {
+      "id": "2",
+      "title": "Heat Waves", 
+      "artist": "Glass Animals",
+      "album": "Dreamland",
+      "duration": "3:58",
+      "imageUrl": "https://via.placeholder.com/300x300/4ECDC4/FFFFFF?text=Glass+Animals"
+    },
+    {
+      "id": "3",
+      "title": "Stay",
+      "artist": "The Kid LAROI & Justin Bieber", 
+      "album": "F*CK LOVE 3: OVER YOU",
+      "duration": "2:21",
+      "imageUrl": "https://via.placeholder.com/300x300/45B7D1/FFFFFF?text=Stay"
+    }
+  ],
+  "tech": [
+    {
+      "id": "1",
+      "title": "ChatGPT Reaches 100M Users",
+      "description": "OpenAI's ChatGPT becomes the fastest-growing consumer application in history.",
+      "category": "AI",
+      "date": "2023-02-01",
+      "imageUrl": "https://via.placeholder.com/300x200/00D2FF/FFFFFF?text=ChatGPT"
+    },
+    {
+      "id": "2",
+      "title": "Apple Vision Pro Announced",
+      "description": "Apple unveils its first spatial computer with revolutionary mixed reality technology.",
+      "category": "Hardware",
+      "date": "2023-06-05", 
+      "imageUrl": "https://via.placeholder.com/300x200/FF9500/FFFFFF?text=Vision+Pro"
+    },
+    {
+      "id": "3",
+      "title": "Flutter 3.16 Released",
+      "description": "Latest Flutter update brings Material 3 support and performance improvements.",
+      "category": "Development",
+      "date": "2023-11-15",
+      "imageUrl": "https://via.placeholder.com/300x200/02569B/FFFFFF?text=Flutter"
+    }
+  ]
+}

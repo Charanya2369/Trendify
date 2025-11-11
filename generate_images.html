@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generate Placeholder Images</title>
+</head>
+<body>
+    <canvas id="canvas" width="300" height="400"></canvas>
+    <script>
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        
+        function generateImage(text, bgColor, textColor, filename) {
+            // Clear canvas
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Set background
+            ctx.fillStyle = bgColor;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            
+            // Set text
+            ctx.fillStyle = textColor;
+            ctx.font = 'bold 24px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            
+            // Draw text
+            const lines = text.split('\\n');
+            const lineHeight = 30;
+            const startY = canvas.height / 2 - (lines.length - 1) * lineHeight / 2;
+            
+            lines.forEach((line, index) => {
+                ctx.fillText(line, canvas.width / 2, startY + index * lineHeight);
+            });
+            
+            // Download image
+            const link = document.createElement('a');
+            link.download = filename;
+            link.href = canvas.toDataURL();
+            link.click();
+        }
+        
+        // Generate images
+        setTimeout(() => {
+            generateImage('Avatar\\nThe Way of Water', '#4A90E2', '#FFFFFF', 'avatar.jpg');
+        }, 100);
+        
+        setTimeout(() => {
+            generateImage('Top Gun\\nMaverick', '#E94B3C', '#FFFFFF', 'topgun.jpg');
+        }, 200);
+        
+        setTimeout(() => {
+            generateImage('Black Panther\\nWakanda Forever', '#9013FE', '#FFFFFF', 'blackpanther.jpg');
+        }, 300);
+        
+        setTimeout(() => {
+            generateImage('Harry Styles\\nAs It Was', '#FF6B6B', '#FFFFFF', 'harry_styles.jpg');
+        }, 400);
+        
+        setTimeout(() => {
+            generateImage('Glass Animals\\nHeat Waves', '#4ECDC4', '#FFFFFF', 'glass_animals.jpg');
+        }, 500);
+        
+        setTimeout(() => {
+            generateImage('Stay\\nThe Kid LAROI', '#45B7D1', '#FFFFFF', 'stay.jpg');
+        }, 600);
+        
+        setTimeout(() => {
+            generateImage('ChatGPT\\n100M Users', '#00D2FF', '#FFFFFF', 'chatgpt.jpg');
+        }, 700);
+        
+        setTimeout(() => {
+            generateImage('Apple\\nVision Pro', '#FF9500', '#FFFFFF', 'vision_pro.jpg');
+        }, 800);
+        
+        setTimeout(() => {
+            generateImage('Flutter 3.16\\nReleased', '#02569B', '#FFFFFF', 'flutter.jpg');
+        }, 900);
+    </script>
+</body>
+</html>
